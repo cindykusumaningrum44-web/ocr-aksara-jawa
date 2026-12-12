@@ -1,0 +1,6 @@
+path: .
+train: pages/images/train
+val: pages/images/val
+
+names:
+  0: text_line
